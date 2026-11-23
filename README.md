@@ -12,7 +12,7 @@ We will use this repository to share Jupyter notebooks and RapidMiner files thro
 
 1. To use the notebook in your local Anaconda environment, simply download the notebook from the top right.
 2. To use the notebook via Google colab, follow the below instructions:
-    - copy the URL into this website: https://openincolab.com
+    - copy the URL into this website: https://colab.research.google.com/github/
     - click on Generate
     - click on the badge that says Open in Colab
 
